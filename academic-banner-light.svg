@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="100%" style="max-width:100%;height:auto;display:block;" role="img" aria-label="肖迅漫 Xunman Xiao - 复旦大学现代物理研究所">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <pattern id="optGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(30,64,175,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="918" height="182" rx="14" fill="url(#bgGrad)" stroke="#BFDBFE" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="182" rx="14" fill="url(#optGrid)"/>
+  <rect x="1" y="28" width="5" height="128" rx="2.5" fill="#1D4ED8"/>
+
+  <!-- Decorative Optical Wavefront Curves on Right -->
+  <g opacity="0.22" fill="none" stroke="#1D4ED8" stroke-width="1.4">
+    <path d="M 730 22 Q 805 92 730 162"/>
+    <path d="M 762 14 Q 848 92 762 170"/>
+    <path d="M 796 8 Q 892 92 796 176"/>
+    <circle cx="842" cy="92" r="4" fill="#1D4ED8"/>
+  </g>
+
+  <!-- Name & PhD Badge -->
+  <text x="32" y="52" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="800" fill="#0F172A">肖迅漫</text>
+  <text x="134" y="51" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="600" fill="#475569">Xunman Xiao</text>
+
+  <rect x="650" y="26" width="240" height="28" rx="14" fill="#DBEAFE"/>
+  <text x="770" y="45" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#1E40AF">复旦大学现代物理研究所 · 物理学直博生</text>
+
+  <!-- Affiliation -->
+  <text x="32" y="84" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14.5" font-weight="700" fill="#1D4ED8">复旦大学现代物理研究所</text>
+  <text x="196" y="84" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" fill="#334155">· 核物理与离子束应用教育部重点实验室（导师：马余刚院士）</text>
+
+  <!-- Concise Top Research Interests -->
+  <text x="32" y="118" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#475569">研究方向：</text>
+  <rect x="102" y="100" width="84" height="25" rx="6" fill="#DBEAFE"/>
+  <text x="144" y="117" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#1E40AF">光学计算</text>
+
+  <rect x="196" y="100" width="96" height="25" rx="6" fill="#D1FAE5"/>
+  <text x="244" y="117" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#065F46">激光核物理</text>
+
+  <rect x="302" y="100" width="112" height="25" rx="6" fill="#E0E7FF"/>
+  <text x="358" y="117" text-anchor="middle" font-family="'Inter','Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#3730A3">AI for Science</text>
+
+  <!-- Bottom Identifier Bar -->
+  <rect x="32" y="140" width="224" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="144" y="157" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#334155">Homepage: xiaoxunman.pages.dev</text>
+
+  <rect x="266" y="140" width="232" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="382" y="157" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#334155">ORCID: 0009-0006-4263-1128</text>
+
+  <rect x="508" y="140" width="216" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="616" y="157" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#334155">Email: XiaoXunman@163.com</text>
+</svg>
